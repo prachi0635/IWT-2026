@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Layout</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5fa;
+            margin: 0;
+            color: #333;
+        }
+        header {
+            background-color: #234e70;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        .card {
+            background-color: white;
+            width: 280px;
+            min-height: 350px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px #ccc;
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .card h2 {
+            color: #234e70;
+            font-size: 22px;
+            margin: 15px 0;
+        }
+        .card p {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        button {
+            background-color: #234e70;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3979b2;
+        }
+        footer {
+            background-color: #234e70;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tech Store</h1>
+        <p>Explore Our Latest Products</p>
+    </header>
+    <main class="container">
+        <article class="card">
+            <img src="https://i.dell.com/assetlink/img/en/dell-dx13260-laptop-c-15000ff100-bl-adobestock-1950708827-dl117nnu-original.png" alt="Laptop">
+            <h2>Laptop</h2>
+            <p>High-performance laptop for students and professionals.</p>
+            <p class="price">Rs. 45,000</p>
+            <button type="button" onclick="alert('Laptop selected!')">Buy Now</button>
+        </article>
+        <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg-ST4dISsENLBKe7OGMI02dBqRfsdzYoCJEsPayDYQw&s=10" alt="Smartphone">
+            <h2>Smartphone</h2>
+            <p>Latest smartphone with advanced features and camera.</p>
+            <p class="price">Rs. 25,000</p>
+            <button type="button" onclick="alert('Smartphone selected!')">Buy Now</button>
+        </article>
+        <article class="card">
+            <img src="https://th.bing.com/th/id/OIP.JjcpExhYJsBDWPMpPKD_LAHaJB?w=156&h=190&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Wireless headphones with clear sound and deep bass.</p>
+            <p class="price">Rs. 3,000</p>
+            <button type="button" onclick="alert('Headphones selected!')">Buy Now</button>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2026 Tech Store. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News Portal</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+            font-size: 1rem;
+        }
+        header {
+            background: #17365d;
+            color: white;
+            text-align: center;
+            padding: 3vh 2vw;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin: 10px;
+        }
+        nav {
+            background: #244b76;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            padding: 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 2rem auto;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 2vw;
+        }
+        .news {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+        article, aside {
+            background: white;
+            padding: 1.2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px #ddd;
+        }
+        article img {
+            width: 100%;
+            height: 18vh;
+            min-height: 120px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        article h2 {
+            font-size: 1.3rem;
+            color: #17365d;
+        }
+        article p {
+            line-height: 1.6;
+        }
+        aside h2 {
+            color: #17365d;
+        }
+        footer {
+            background: #17365d;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+        @media (max-width: 1024px) {
+            .news {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .container {
+                grid-template-columns: 2fr 1fr;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+        @media (max-width: 600px) {
+            .container {
+                grid-template-columns: 1fr;
+                width: 95%;
+            }
+            .news {
+                grid-template-columns: 1fr;
+            }
+            nav {
+                gap: 1rem;
+                flex-direction: column;
+                align-items: center;
+            }
+            header h1 {
+                font-size: 1.6rem;
+            }
+            article img {
+                height: 25vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Stay Updated, Stay Informed</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+        <a href="#education">Education</a>
+    </nav>
+    <main class="container" id="home">
+        <section class="news" aria-label="Latest News">
+            <article id="technology">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT56OgLONVuTS_mn8CLf-6nNqlcnSU84ZfOMTOo3vseew&s=10" alt="Technology News">
+                <h2>Technology Updates</h2>
+                <p>Discover the latest innovations in artificial intelligence and digital technology.</p>
+            </article>
+            <article id="sports">
+                <img src="https://img.olympics.com/images/image/private/t_s_pog_staticContent_hero_xl_2x/f_auto/primary/ngdjbafv3twathukjbq2" alt="Sports News">
+                <h2>Sports Highlights</h2>
+                <p>Explore recent sports events, tournaments and achievements around the world.</p>
+            </article>
+            <article id="education">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-i9ypXH4AZB1UbrNIXkbIddLbJFtHHHSWgL4LZLTl6r5y9b-pUXdnawc&s" alt="Education News">
+                <h2>Education News</h2>
+                <p>Stay informed about educational opportunities, online learning and academic updates.</p>
+            </article>
+        </section>
+        <aside>
+            <h2>Trending News</h2>
+            <ul>
+                <li>AI in Education</li>
+                <li>Digital India</li>
+                <li>Online Learning</li>
+                <li>Technology Trends</li>
+            </ul>
+        </aside>
+    </main>
+    <footer>
+        <p>&copy; 2026 Daily News Portal. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

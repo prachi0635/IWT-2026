@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Food Menu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff8f0;
+            color: #333;
+        }
+        header {
+            background-color: #a83232;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            background-color: #752323;
+            padding: 15px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            padding: 30px;
+        }
+        .card {
+            flex: 1 1 250px;
+            max-width: 320px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 3px 8px #ddd;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .card h2 {
+            color: #a83232;
+            font-size: 22px;
+        }
+        .card p {
+            line-height: 1.5;
+        }
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: auto;
+        }
+        button {
+            background-color: #a83232;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #752323;
+        }
+        footer {
+            background-color: #752323;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+                align-items: center;
+                padding: 15px;
+            }
+            .card {
+                width: 100%;
+                max-width: 400px;
+                flex: 1 1 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Foodie's Corner</h1>
+        <p>Delicious Food, Happy Mood!</p>
+    </header>
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#pizza">Pizza</a>
+        <a href="#burger">Burger</a>
+        <a href="#dessert">Dessert</a>
+    </nav>
+    <main id="menu" class="menu">
+        <article class="card" id="pizza">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoi5EDH8icj4AQA5g2sAR9YcBw-1bnasET00e8NgbZPQ&s=10" alt="Cheese Pizza">
+            <h2>Cheese Pizza</h2>
+            <p>Freshly baked pizza topped with mozzarella cheese.</p>
+            <p class="price">Rs. 299</p>
+            <button type="button" onclick="alert('Pizza added to order!')">Order Now</button>
+        </article>
+        <article class="card" id="burger">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHGF75URAbPjiCy9IeVfMLMFRVSxvdA3DtwzVvxCymLQ&s=10" alt="Veg Burger">
+            <h2>Veg Burger</h2>
+            <p>Crispy vegetable patty with fresh lettuce and sauces.</p>
+            <p class="price">Rs. 149</p>
+            <button type="button" onclick="alert('Burger added to order!')">Order Now</button>
+        </article>
+        <article class="card" id="dessert">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMCQgCB556vgISUEs52x3btCmlEvK9vxQehfOUoHQJbQ&s=10" alt="Ice Cream">
+            <h2>Ice Cream</h2>
+            <p>Delicious creamy ice cream with chocolate topping.</p>
+            <p class="price">Rs. 99</p>
+            <button type="button" onclick="alert('Ice Cream added to order!')">Order Now</button>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2026 Foodie's Corner. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

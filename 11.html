@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demonstration</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h2 {
+            color: #234e70;
+            font-size: 24px;
+            text-transform: uppercase;
+        }
+        #intro {
+            color: #444;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        ul li {
+            margin: 8px;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="color: white; text-align: center;">
+            ABC College
+        </h1>
+        <p style="color: #e0e0e0; text-align: center;">
+            Welcome to Our Learning Portal
+        </p>
+    </header>
+    <main>
+        <section>
+            <h2>About Our College</h2>
+            <p id="intro">ABC College provides quality education in technology, management and science.</p>
+            <p class="highlight">Admissions are open for the academic session 2026-27!</p>
+        </section>
+        <section>
+            <h2>Our Courses</h2>
+            <ul>
+                <li>Bachelor of Computer Applications</li>
+                <li>Bachelor of Technology</li>
+                <li>Bachelor of Business Administration</li>
+            </ul>
+        </section>
+        <section>
+            <h2>CSS Styling Methods</h2>
+            <p style="color: red; font-weight: bold;">
+                This paragraph uses Inline CSS.
+            </p>
+            <p class="internal-demo">
+                This paragraph uses Internal CSS.
+            </p>
+            <p class="external-demo">
+                This paragraph uses External CSS.
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+    <style>
+        .internal-demo {
+            color: green;
+            font-style: italic;
+            text-decoration: underline;
+        }
+    </style>
+</body>
+</html>

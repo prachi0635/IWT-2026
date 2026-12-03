@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background-color: #234a78;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #163454;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+        nav a:hover {
+            color: #ffdd57;
+        }
+        main {
+            max-width: 850px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #234a78;
+        }
+        input, select, textarea {
+            padding: 10px;
+            margin: 8px 0;
+            width: 95%;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #234a78;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3975b3;
+        }
+        .message {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 12px;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #163454;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ABC College Student Portal</h1>
+        <p>Your Gateway to Academic Success</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#profile">Profile</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+    <main>
+        <section id="home">
+            <h2>Welcome, Student!</h2>
+            <p>Access your courses, manage your profile and submit feedback easily.</p>
+            <div class="message" role="status">
+                Welcome! Your student portal is ready to use.
+            </div>
+        </section>
+        <section id="courses">
+            <h2>Available Courses</h2>
+            <ul>
+                <li>Web Development</li>
+                <li>Python Programming</li>
+                <li>Database Management</li>
+                <li>Computer Networks</li>
+            </ul>
+            <button type="button" onclick="alert('Course details will be available soon!')">View Courses</button>
+        </section>
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <form onsubmit="event.preventDefault(); document.getElementById('profileMsg').textContent='Profile saved successfully!';">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" required placeholder="Enter your name">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" required placeholder="Enter your email">
+                <label for="course">Select Course:</label>
+                <select id="course" required>
+                    <option value="">--Select Course--</option>
+                    <option>BCA</option>
+                    <option>B.Tech</option>
+                    <option>BBA</option>
+                </select>
+                <button type="submit">Save Profile</button>
+                <p id="profileMsg" role="status"></p>
+            </form>
+        </section>
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+            <form onsubmit="event.preventDefault(); document.getElementById('feedbackMsg').textContent='Thank you! Feedback submitted successfully.';">
+                <label for="comments">Your Feedback:</label>
+                <textarea id="comments" rows="4" required placeholder="Write your feedback here"></textarea>
+                <button type="submit">Submit Feedback</button>
+                <p id="feedbackMsg" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - CSS Selectors</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5fa;
+            color: #333;
+            margin: 0;
+        }
+        header {
+            background-color: #234e70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .profile {
+            background: white;
+            max-width: 650px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+        h2 {
+            color: green;
+        }
+        .student-name {
+            color: blue;
+        }
+        #student-name {
+            color: #9b239b;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        .info {
+            background-color: #e8f2ff;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        input[type="email"] {
+            border: 2px solid #234e70;
+            padding: 10px;
+            width: 90%;
+        }
+        .profile p {
+            letter-spacing: 0.3px;
+        }
+        .profile .highlight {
+            color: #b45309;
+            font-weight: bold;
+        }
+        button {
+            background-color: #234e70;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3979b2;
+        }
+        footer {
+            background-color: #234e70;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ABC College</h1>
+        <p>Student Profile Portal</p>
+    </header>
+    <main class="profile">
+        <h2 id="student-name" class="student-name">Student: Priya Sharma</h2>
+        <p class="info"><strong>Roll Number:</strong> 202601</p>
+        <p class="info"><strong>Course:</strong> BCA</p>
+        <p class="info"><strong>Semester:</strong> 2nd</p>
+        <p class="highlight">Academic Status: Active</p>
+        <h3>About Student</h3>
+        <p>Priya is interested in web development, programming and database management.</p>
+        <h3>Contact Information</h3>
+        <label for="email">Email Address:</label><br><br>
+        <input type="email" id="email" value="priya@example.com">
+        <br><br>
+        <button type="button" onclick="alert('Profile viewed successfully!')">View Profile</button>
+    </main>
+    <footer>
+        <p>&copy; 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

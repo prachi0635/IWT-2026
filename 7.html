@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form Validation</title>
+</head>
+<body>
+    <h2>College Student Registration Form</h2>
+    <hr>
+    <form action="#" method="get">
+        <label>Full Name:</label>
+        <input type="text" name="name" required
+        minlength="3" maxlength="30"
+        pattern="[A-Za-z ]+"
+        title="Only alphabets and spaces allowed">
+        <br><br>
+        <label>Email:</label>
+        <input type="email" name="email" required
+        placeholder="Enter valid email">
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="password" required
+        minlength="8" maxlength="16"
+        title="Password must contain 8 to 16 characters">
+        <br><br>
+        <label>Age:</label>
+        <input type="number" name="age"
+        min="16" max="60" required>
+        <br><br>
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile" required
+        pattern="[0-9]{10}" maxlength="10"
+        title="Enter exactly 10 digits">
+        <br><br>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender"
+        value="Male" required> Male
+        <input type="radio" name="gender"
+        value="Female"> Female
+        <input type="radio" name="gender"
+        value="Other"> Other
+        <br><br>
+        <label>Select Course:</label>
+        <select name="course" required>
+            <option value="">--Select Course--</option>
+            <option value="BCA">BCA</option>
+            <option value="BTech">B.Tech</option>
+            <option value="BBA">BBA</option>
+            <option value="MBA">MBA</option>
+        </select>
+        <br><br>
+        <label>Address:</label><br>
+        <textarea name="address" rows="3" cols="35"
+        minlength="10" maxlength="150" required
+        placeholder="Enter your address"></textarea>
+        <br><br>
+        <input type="checkbox" name="terms" required>
+        I agree to the terms and conditions.
+        <br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+    </form>
+</body>
+</html>
