@@ -18,9 +18,9 @@ All practicals are stored as individual HTML files in the main repository direct
 
 ```text
 IWT/
-├── 2.html
-├── 3.html
-├── 4.html
+├── 02.html
+├── 03.html
+├── 04.html
 ├── ...
 ├── 21.html
 ├── style.css
