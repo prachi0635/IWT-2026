@@ -18,11 +18,11 @@ All practicals are stored as individual HTML files in the main repository direct
 
 ```text
 IWT/
+├── 01.html
 ├── 02.html
 ├── 03.html
-├── 04.html
 ├── ...
-├── 21.html
+├── 24.html
 ├── style.css
 └── README.md
 ```
